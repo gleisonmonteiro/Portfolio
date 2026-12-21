@@ -18,3 +18,5 @@ JavaScript validado com node --check; CSS analisado com PostCSS; arquivos refere
 Alterações preparadas em cópia isolada da versão publicada. Trabalho pendente em C:\Codex\Porfolio preservado. Publicação solicitada pelo proprietário após revisão da prévia. Repositório gleisonmonteiro/Portfolio, branch main.
 
 Foto do Release preservada inteira, sem zoom ou recorte, alinhada ao nome, com espaço reduzido e mantendo o letreiro Microsoft. Textos fiscais atualizados com IBS e CBS em PT/EN/ES; exemplos e cálculos financeiros originais preservados.
+
+Ajuste da borda: círculo externo de 220 para 198 px, mantendo a imagem em 218 px; apenas a margem escura é ocultada, com Microsoft preservado. Conferido no navegador.
