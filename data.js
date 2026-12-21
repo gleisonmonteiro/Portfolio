@@ -2,8 +2,7 @@ window.PORTFOLIO_DATA = {
   contacts: {
     whatsapp: "https://wa.me/5585994391399",
     email: "mailto:gleisonmonteiro@gmail.com",
-    linkedin: "https://www.linkedin.com/in/gleison-monteiro-06115340/",
-    github: "https://github.com/gleisonmonteiro/Portfolio"
+    linkedin: "https://www.linkedin.com/in/gleison-monteiro-06115340/"
   },
 
   heroKpis: [
@@ -81,7 +80,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       title: "Risco fiscal",
-      subtitle: "XML, pedido, entrada, imposto e operação por UF.",
+      subtitle: "XML, pedido, entrada e conferência de ICMS, IBS e CBS.",
       filters: ["UF: Todas", "Operação: Entrada", "Status: Divergente"],
       kpis: [["XML importados", "1.248"], ["Divergências", "18"], ["UF crítica", "CE"]],
       chart: { type: "donut", values: [56, 28, 10, 6] },
@@ -108,7 +107,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       title: "Dashboard fiscal",
-      tag: "XML | Impostos | SPED",
+      tag: "XML | ICMS, IBS e CBS | SPED",
       filters: ["UF", "Operação", "Status"],
       kpis: [["XML", "1.248"], ["Divergências", "18"], ["SPED", "92%"]],
       chart: { type: "bars", values: [82, 76, 64, 48, 91], labels: ["CE", "SP", "RJ", "PE", "BA"] },
@@ -173,7 +172,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       title: "Painel Fiscal",
-      accent: "XML, UF e SPED",
+      accent: "XML, ICMS, IBS, CBS e SPED",
       filters: ["UF: Todas", "Operação: Entrada", "Status: Divergente"],
       kpis: [["XML importados", "1.248"], ["Divergências", "18"], ["SPED", "92%"], ["UF crítica", "CE"]],
       charts: [
@@ -250,9 +249,9 @@ window.PORTFOLIO_DATA = {
 
   automationSteps: [
     { title: "Entrada de XML", status: "1.248 XMLs lidos", detail: "Notas organizadas por fornecedor, UF, CFOP e operação.", tone: "blue" },
-    { title: "Validação fiscal", status: "18 alertas", detail: "ICMS, CST, NCM, CFOP e regra por UF em conferência.", tone: "yellow" },
+    { title: "Validação fiscal", status: "18 alertas", detail: "ICMS, IBS, CBS, CST, NCM, CFOP e regras fiscais em conferência.", tone: "yellow" },
     { title: "Conferência com pedido", status: "R$ 3,7 mil divergentes", detail: "Valor XML comparado com pedido, custo e entrada.", tone: "red" },
-    { title: "Cálculo de impostos", status: "92% validado", detail: "Base, alíquota e impacto no custo de compra.", tone: "green" },
+    { title: "Cálculo de impostos", status: "92% validado", detail: "Base, alíquota e impacto no custo de compra, incluindo IBS e CBS.", tone: "green" },
     { title: "Lançamento ERP", status: "fila controlada", detail: "Pendências separadas antes de alimentar rotina interna.", tone: "blue" },
     { title: "Disparo WhatsApp", status: "card executivo programado", detail: "Envio automático para a diretoria com os principais indicadores, conforme a programação solicitada.", tone: "green" },
     { title: "Auditoria SPED", status: "trilha limpa", detail: "Rastreio para fechamento fiscal e revisão preventiva.", tone: "green" }

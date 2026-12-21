@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gleison Monteiro | BI, ERP e Decisão Executiva</title>
   <meta name="description" content="Portfólio visual de Gleison Monteiro com dashboards executivos, ERP, BI financeiro, fiscal, estoque, compras, vendas e automações.">
-  <link rel="stylesheet" href="./styles.css?v=20260516-dashboard-vitrine">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('gleison-site-theme')==='light'?'light':'dark'}catch{document.documentElement.dataset.theme='dark'}</script>
+  <link rel="stylesheet" href="./styles.css?v=20261221">
+  <link rel="stylesheet" href="./preferences.css?v=20261221">
 </head>
 <body>
   <div class="noise-layer" aria-hidden="true"></div>
@@ -15,16 +17,19 @@
     <button class="icon-button" type="button" data-menu-toggle aria-label="Abrir menu">Menu</button>
   </div>
 
+  <div class="site-preferences mobile-preferences"><div class="theme-switcher" role="group" aria-label="Selecionar tema"><button type="button" data-theme-choice="light" aria-pressed="false"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span>Claro</span></button><button type="button" data-theme-choice="dark" aria-pressed="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>Escuro</span></button></div><div class="language-switcher" role="group" aria-label="Selecionar idioma"><button class="lang-button active" type="button" data-lang="pt-BR" aria-pressed="true" title="Português (Brasil)"><svg class="lang-flag" viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#009b3a"/><path d="M30 4 56 21 30 38 4 21Z" fill="#ffdf00"/><circle cx="30" cy="21" r="9" fill="#002776"/><path d="M21.5 19.5c6-2 12.5-1.3 17 1.7" fill="none" stroke="#fff" stroke-width="1.25"/><g fill="#fff"><circle cx="27" cy="17" r=".8"/><circle cx="32" cy="18" r=".7"/><circle cx="35" cy="22" r=".7"/><circle cx="28" cy="24" r=".7"/><circle cx="24" cy="21" r=".6"/></g></svg><span class="lang-code">PT</span></button><button class="lang-button" type="button" data-lang="en" aria-pressed="false" title="English"><svg class="lang-flag" viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#fff"/><g fill="#b22234"><rect width="60" height="3.24"/><rect y="6.46" width="60" height="3.24"/><rect y="12.92" width="60" height="3.24"/><rect y="19.38" width="60" height="3.24"/><rect y="25.85" width="60" height="3.24"/><rect y="32.31" width="60" height="3.24"/><rect y="38.77" width="60" height="3.23"/></g><rect width="25.8" height="22.62" fill="#3c3b6e"/><g fill="#fff"><path d="M2.2 2.1h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2ZM4.7 6.2H6l-1 .8.4 1.2-1-.7-1 .7L3.8 7l-1-.8H4l.4-1.2.3 1.2Zm5 0H11l-1 .8.4 1.2-1-.7-1 .7L8.8 7l-1-.8H9l.4-1.2.3 1.2Zm5 0H16l-1 .8.4 1.2-1-.7-1 .7-.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0H21l-1 .8.4 1.2-1-.7-1 .7-.4-1.2-1-.8h1.2l.4-1.2.3 1.2ZM2.2 10.3h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2ZM4.7 14.4H6l-1 .8.4 1.2-1-.7-1 .7-.4-1.2-1-.8H4l.4-1.2.3 1.2Zm5 0H11l-1 .8.4 1.2-1-.7-1 .7-.4-1.2-1-.8H9l.4-1.2.3 1.2Zm5 0H16l-1 .8.4 1.2-1-.7-1 .7-.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0H21l-1 .8.4 1.2-1-.7-1 .7-.4-1.2-1-.8h1.2l.4-1.2.3 1.2ZM2.2 18.5h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Z"/></g></svg><span class="lang-code">EN</span></button><button class="lang-button" type="button" data-lang="es" aria-pressed="false" title="Español"><svg class="lang-flag" viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#aa151b"/><rect y="10.5" width="60" height="21" fill="#f1bf00"/><g transform="translate(18 12)"><path d="M3 2h8v10c0 4-1.8 6-4 7-2.2-1-4-3-4-7Z" fill="#d9262e" stroke="#8b0d16" stroke-width=".7"/><path d="M4.5 4h5v4h-5Z" fill="#f7d117"/><path d="M4.5 9h2.2v4H4.5Zm2.8 0h2.2v4H7.3Z" fill="#fff"/><path d="M1.2 2h1.2v15H1.2Zm11.4 0h1.2v15h-1.2Z" fill="#b08d18"/><path d="M.3 1.2h3v1.2h-3Zm11 0h3v1.2h-3ZM4 0h6l-1 1H5Z" fill="#d8aa20"/><ellipse cx="7" cy="19.2" rx="5.2" ry="1" fill="#2d7d46"/></g></svg><span class="lang-code">ES</span></button></div></div>
   <div class="portfolio-shell">
     <aside class="sidebar" id="sidebar">
       <a class="brand" href="#inicio" aria-label="Voltar ao início">
         <img class="brand-logo" src="./assets/logo-radiola.png" alt="Logo Radiola">
         <span>
           <strong>Gleison Monteiro</strong>
-          <small>ERP | BI | Diretoria</small>
+          <small>ERP | BI | Diretoria | Automações</small>
+          <small class="brand-services">Desenvolvimento de sistemas personalizados</small>
         </span>
       </a>
 
+      <div class="site-preferences desktop-preferences"><div class="theme-switcher" role="group" aria-label="Selecionar tema"><button type="button" data-theme-choice="light" aria-pressed="false"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span>Claro</span></button><button type="button" data-theme-choice="dark" aria-pressed="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>Escuro</span></button></div><div class="language-switcher" role="group" aria-label="Selecionar idioma"><button class="lang-button active" type="button" data-lang="pt-BR" aria-pressed="true" title="Português (Brasil)"><svg class="lang-flag" viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#009b3a"/><path d="M30 4 56 21 30 38 4 21Z" fill="#ffdf00"/><circle cx="30" cy="21" r="9" fill="#002776"/><path d="M21.5 19.5c6-2 12.5-1.3 17 1.7" fill="none" stroke="#fff" stroke-width="1.25"/><g fill="#fff"><circle cx="27" cy="17" r=".8"/><circle cx="32" cy="18" r=".7"/><circle cx="35" cy="22" r=".7"/><circle cx="28" cy="24" r=".7"/><circle cx="24" cy="21" r=".6"/></g></svg><span class="lang-code">PT</span></button><button class="lang-button" type="button" data-lang="en" aria-pressed="false" title="English"><svg class="lang-flag" viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#fff"/><g fill="#b22234"><rect width="60" height="3.24"/><rect y="6.46" width="60" height="3.24"/><rect y="12.92" width="60" height="3.24"/><rect y="19.38" width="60" height="3.24"/><rect y="25.85" width="60" height="3.24"/><rect y="32.31" width="60" height="3.24"/><rect y="38.77" width="60" height="3.23"/></g><rect width="25.8" height="22.62" fill="#3c3b6e"/><g fill="#fff"><path d="M2.2 2.1h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2ZM4.7 6.2H6l-1 .8.4 1.2-1-.7-1 .7L3.8 7l-1-.8H4l.4-1.2.3 1.2Zm5 0H11l-1 .8.4 1.2-1-.7-1 .7L8.8 7l-1-.8H9l.4-1.2.3 1.2Zm5 0H16l-1 .8.4 1.2-1-.7-1 .7-.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0H21l-1 .8.4 1.2-1-.7-1 .7-.4-1.2-1-.8h1.2l.4-1.2.3 1.2ZM2.2 10.3h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2ZM4.7 14.4H6l-1 .8.4 1.2-1-.7-1 .7-.4-1.2-1-.8H4l.4-1.2.3 1.2Zm5 0H11l-1 .8.4 1.2-1-.7-1 .7-.4-1.2-1-.8H9l.4-1.2.3 1.2Zm5 0H16l-1 .8.4 1.2-1-.7-1 .7-.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0H21l-1 .8.4 1.2-1-.7-1 .7-.4-1.2-1-.8h1.2l.4-1.2.3 1.2ZM2.2 18.5h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Zm5 0h1.3l-1 .8.4 1.2-1-.7-1 .7.4-1.2-1-.8h1.2l.4-1.2.3 1.2Z"/></g></svg><span class="lang-code">EN</span></button><button class="lang-button" type="button" data-lang="es" aria-pressed="false" title="Español"><svg class="lang-flag" viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#aa151b"/><rect y="10.5" width="60" height="21" fill="#f1bf00"/><g transform="translate(18 12)"><path d="M3 2h8v10c0 4-1.8 6-4 7-2.2-1-4-3-4-7Z" fill="#d9262e" stroke="#8b0d16" stroke-width=".7"/><path d="M4.5 4h5v4h-5Z" fill="#f7d117"/><path d="M4.5 9h2.2v4H4.5Zm2.8 0h2.2v4H7.3Z" fill="#fff"/><path d="M1.2 2h1.2v15H1.2Zm11.4 0h1.2v15h-1.2Z" fill="#b08d18"/><path d="M.3 1.2h3v1.2h-3Zm11 0h3v1.2h-3ZM4 0h6l-1 1H5Z" fill="#d8aa20"/><ellipse cx="7" cy="19.2" rx="5.2" ry="1" fill="#2d7d46"/></g></svg><span class="lang-code">ES</span></button></div></div>
       <nav class="side-nav" aria-label="Navegação principal">
         <a class="nav-link is-active" href="#inicio"><span>01</span>Início</a>
         <a class="nav-link" href="#automacoes"><span>02</span>Automações</a>
@@ -261,10 +266,11 @@
             <div><span>Resultado final</span><strong id="dreProfit">R$ 0</strong></div>
             <div><span>Margem líquida</span><strong id="dreMargin">0%</strong></div>
           </div>
+          <p class="dre-instruction" id="dreInstruction"><strong>Experimente:</strong> arraste as barras abaixo para simular vendas, margem e despesas. Os resultados mudam na hora.</p>
           <div class="dre-controls">
-            <label>Venda adicional <strong id="salesLiftValue">0%</strong><input id="salesLift" type="range" min="-10" max="40" value="12"></label>
-            <label>Ganho de margem <strong id="marginLiftValue">0 p.p.</strong><input id="marginLift" type="range" min="-3" max="8" value="2"></label>
-            <label>Redução de despesa <strong id="expenseCutValue">0%</strong><input id="expenseCut" type="range" min="0" max="25" value="8"></label>
+            <label>Venda adicional <strong id="salesLiftValue">0%</strong><input id="salesLift" aria-describedby="dreInstruction" type="range" min="-10" max="40" value="12"></label>
+            <label>Ganho de margem <strong id="marginLiftValue">0 p.p.</strong><input id="marginLift" aria-describedby="dreInstruction" type="range" min="-3" max="8" value="2"></label>
+            <label>Redução de despesa <strong id="expenseCutValue">0%</strong><input id="expenseCut" aria-describedby="dreInstruction" type="range" min="0" max="25" value="8"></label>
           </div>
           <div class="dre-table-wrap">
             <table class="dre-table" aria-label="Composição simulada da DRE">
@@ -367,6 +373,7 @@
 
       <section id="release" class="release-section section-panel reveal">
         <div class="section-heading">
+          <div class="profile-photo"><img class="profile-portrait" src="./assets/gleison-monteiro.png" alt="Gleison Monteiro" width="180" height="180" loading="lazy"></div>
           <p class="eyebrow">Release profissional</p>
           <h2>Gleison Monteiro</h2>
           <p>Especialista em ERP, BI e inteligência operacional, com atuação prática em varejo, atacado, indústria, financeiro, fiscal, estoque, compras, produção e diretoria.</p>
@@ -412,7 +419,9 @@
     </main>
   </div>
 
+  <script src="./translations.js?v=20261221"></script>
+  <script src="./preferences.js?v=20261221"></script>
   <script src="./data.js?v=20260516-dashboard-vitrine"></script>
-  <script src="./script.js?v=20260516-dashboard-vitrine"></script>
+  <script src="./script.js?v=20261221"></script>
 </body>
 </html>

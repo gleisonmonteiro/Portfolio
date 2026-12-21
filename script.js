@@ -11,7 +11,7 @@ function createElement(tag, className, content) {
 }
 
 function formatCurrency(value) {
-  return value.toLocaleString("pt-BR", {
+  return value.toLocaleString(window.SitePreferences?.locale || "pt-BR", {
     style: "currency",
     currency: "BRL",
     maximumFractionDigits: 0
@@ -19,7 +19,7 @@ function formatCurrency(value) {
 }
 
 function formatPercent(value) {
-  return `${(value * 100).toFixed(1).replace(".", ",")}%`;
+  return new Intl.NumberFormat(window.SitePreferences?.locale || "pt-BR", {style:"percent",minimumFractionDigits:1,maximumFractionDigits:1}).format(value);
 }
 
 function setContactLinks() {
@@ -513,7 +513,7 @@ function setupDreSimulator() {
     let animationFrame = 0;
 
     function pauseDemo() {
-      pausedUntil = Date.now() + 10000;
+      pausedUntil = Infinity;
       simulator.classList.remove("is-auto-playing");
       if (animationFrame) window.cancelAnimationFrame(animationFrame);
     }
@@ -571,6 +571,7 @@ function setupDreSimulator() {
   }
 
   [salesLift, marginLift, expenseCut].forEach((input) => input.addEventListener("input", updateDre));
+  window.addEventListener("site:languagechange", updateDre);
   updateDre();
   startAnimatedDemo();
 }
@@ -623,6 +624,7 @@ function setupPriceCalculator() {
   [costInput, markupInput, expenseInput, discountInput].forEach((input) => {
     input.addEventListener("input", updatePriceTable);
   });
+  window.addEventListener("site:languagechange", updatePriceTable);
   updatePriceTable();
 }
 
@@ -640,7 +642,9 @@ function setupNavigation() {
       document.body.classList.remove("is-menu-open");
       if (!section) return;
       event.preventDefault();
-      const offset = window.matchMedia("(max-width: 980px)").matches ? 86 : 14;
+      const offset = window.matchMedia("(max-width: 980px)").matches
+        ? (qs(".mobile-topbar")?.getBoundingClientRect().height || 82) + (qs(".mobile-preferences")?.getBoundingClientRect().height || 0) + 14
+        : 14;
       window.scrollTo({ top: Math.max(section.offsetTop - offset, 0), behavior: "auto" });
       window.history.pushState(null, "", href);
     });
